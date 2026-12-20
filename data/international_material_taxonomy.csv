@@ -1,0 +1,29 @@
+material,indicative_hs_heading,domestic_category,prototype_access
+Ferrous steel scrap,7204,Metal scrap,Candidate
+Copper scrap,7404,Metal scrap,Candidate
+Aluminium scrap,7602,Metal scrap,Candidate
+Recovered paper / cardboard,4707,Paper & cardboard,Candidate
+Glass cullet,7001,Glass,Review
+Plastic scrap,3915,Plastic,Restricted
+Ships for dismantling,8908,Specialized industrial waste,Specialist
+Used electronics / e-waste,8549,Electronic waste,Restricted
+Used battery scrap,8549,Batteries,Restricted
+Fly ash / industrial ash,2621,"Fly ash, bottom ash & FGD residues",Restricted
+Oil / hydrocarbon waste,2710,Oil & gas / hydrocarbon waste,Restricted
+Chemical / hazardous residues,3825,Chemical & hazardous waste,Restricted
+Biomedical / clinical waste,3825,Biomedical waste,Restricted
+Radioactive / nuclear material,Not assigned,Radioactive & nuclear waste,Aggregate only
+Unknown / mixed consignment,Unclassified,Other / unknown waste,Restricted
+Textile offcuts / worn textiles,6310,Textiles,Review
+Used tyres / rubber waste,4004,Tyres & rubber,Restricted
+Wood residues,4401,Wood & furniture,Review
+Spent catalysts / metallurgical residues,Not assigned,Metallurgical slag & dust,Restricted
+Mining and mineral residues,Not assigned,Mining & mineral waste,Restricted
+Construction and demolition residues,Not assigned,Construction & demolition,Restricted
+Mixed municipal or commercial waste,Not assigned,Household solid waste,Restricted
+Food / agricultural / animal residues,Not assigned,Food & organic waste,Restricted
+Sewage / industrial wastewater sludge,Not assigned,Sewage & wastewater sludge,Restricted
+Pharmaceutical waste,Not assigned,Pharmaceutical waste,Restricted
+Commercial mixed waste,Not assigned,Commercial mixed waste,Restricted
+Agricultural residues,Not assigned,Agricultural residues,Restricted
+Animal residues,Not assigned,Animal waste,Restricted

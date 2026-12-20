@@ -1,0 +1,12 @@
+source,scope,url,limitations
+DGCI&S / Department of Commerce,"India trade statistics: import country, commodity, quantity and value",https://www.commerce.gov.in/ministryofcommerce/node/893,"Public aggregate statistics; not individual offers, consignment IDs or recovery outcomes"
+UN Comtrade,Global exports/imports by product and partner,https://comtrade.un.org/en/,Public aggregate statistics; publication lags and classification differences
+DGFT,"Foreign trade policy, ITC-HS, current notifications / HBP",https://www.dgft.gov.in/,"Verify exact current 8-digit code, policy, conditions and exemptions with professional"
+DGFT PSIC portal guidance,Pre-shipment inspection workflow for metallic scrap,https://content.dgft.gov.in/Website/IAR_CP_User_Manual_v1.0_%281%29.pdf,Applicability varies by consignment and current policy
+"MoEFCC / Parliament reply, 16 Dec 2024","Hazardous waste import framework; reported inventory ~547,000 MT",https://www.pib.gov.in/PressReleasePage.aspx?PRID=2084811&lang=2&reg=48,"Historical published inventory figure, reporting period not stated in this reply; not a current annual total"
+MoEFCC,Document appraisal checklist for hazardous/other waste imports,https://moef.gov.in/uploads/2024/01/OM-NSWS-09-01-2024.pdf,"For authorized specialists, not an approval"
+Basel Convention,E-waste amendments; prior informed consent from 1 Jan 2025 for applicable parties,https://www.basel.int/tabid/10103,Country obligations and national import bans also apply
+IMO,Hong Kong Convention entered into force 26 June 2025,https://www.imo.org/en/mediacentre/hottopics/pages/recycling-of-ships-and-hong-kong-convention.aspx,"Ship recycling is a separate specialist, authorization-based workflow"
+"Ministry of Ports, Shipping and Waterways",India ship recycling sector and policy,https://www.shipmin.gov.in/en/node/138,Verify current statutory notifications and facility status
+CBIC / ICEGATE,Customs declarations / authorized document access,https://www.icegate.gov.in/,Shipment-level access requires authorization and data-sharing; not a public national consignment API
+CPCB,Waste reporting and authorization context,https://cpcb.nic.in/,Validate with relevant state authorities and facility records
